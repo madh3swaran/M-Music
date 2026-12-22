@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/nowRootContainer" android:background="?pmBackground" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/ivCustomBg" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" android:contentDescription="Custom Background" />
+    <View android:id="@id/bgDimOverlay" android:background="#88000000" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <LinearLayout android:orientation="vertical" android:id="@id/nowContentLayout" android:padding="20.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageButton android:id="@id/btnBack" android:background="?selectableItemBackgroundBorderless" android:layout_width="42.0dp" android:layout_height="42.0dp" android:src="@drawable/ic_back" android:contentDescription="Back" app:tint="?pmTextPrimary" />
+            <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="?pmTextSecondary" android:gravity="center" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="NOW PLAYING" android:layout_weight="1.0" />
+            <ImageButton android:id="@id/btnEqualizer" android:background="?selectableItemBackgroundBorderless" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_equalizer" android:contentDescription="Equalizer" app:tint="?pmPrimary" />
+            <ImageButton android:id="@id/btnSleepTimer" android:background="?selectableItemBackgroundBorderless" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_timer" android:contentDescription="Sleep Timer" app:tint="?pmTextPrimary" />
+            <ImageButton android:id="@+id/btnMorePlayer" android:background="?selectableItemBackgroundBorderless" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_more_vert" android:contentDescription="More Actions" app:tint="?pmTextPrimary" />
+        </LinearLayout>
+        <FrameLayout android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+            <com.google.android.material.card.MaterialCardView android:layout_gravity="center" android:id="@id/cardAlbumArt" android:layout_width="270.0dp" android:layout_height="270.0dp" app:cardBackgroundColor="?pmSurfaceElevated" app:cardCornerRadius="30.0dp" app:cardElevation="12.0dp" app:strokeColor="?pmCardStrokeColor" app:strokeWidth="?pmCardStrokeWidth">
+                <ImageView android:id="@id/ivNowArt" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/ic_music_note" android:scaleType="centerCrop" />
+            </com.google.android.material.card.MaterialCardView>
+        </FrameLayout>
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="?pmPrimary" android:id="@id/tvNowFormat" android:background="?pmSurfaceElevated" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="FLAC" android:paddingHorizontal="12.0dp" android:paddingVertical="4.0dp" />
+            <TextView android:textSize="11.0sp" android:textColor="?pmSecondary" android:id="@id/tvSleepBadge" android:background="?pmSurfaceElevated" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8.0dp" android:paddingHorizontal="10.0dp" android:paddingVertical="4.0dp" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dp">
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textSize="22.0sp" android:textStyle="bold" android:textColor="?pmTextPrimary" android:ellipsize="marquee" android:id="@id/tvNowTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="No Track Playing" android:singleLine="true" />
+                <TextView android:textSize="15.0sp" android:textColor="?pmTextSecondary" android:ellipsize="end" android:id="@id/tvNowArtist" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="Select a track" android:singleLine="true" />
+            </LinearLayout>
+            <ImageButton android:id="@id/btnNowFavorite" android:background="?selectableItemBackgroundBorderless" android:layout_width="46.0dp" android:layout_height="46.0dp" android:src="@drawable/ic_heart_outline" android:contentDescription="Favorite" app:tint="?pmPrimary" />
+        </LinearLayout>
+        <SeekBar android:id="@id/seekBar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dp" android:progressTint="?pmPrimary" android:thumbTint="?pmPrimary" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="6.0dp">
+            <TextView android:textSize="12.0sp" android:textColor="?pmTextSecondary" android:id="@id/tvCurrentTime" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="0:00" android:layout_weight="1.0" />
+            <TextView android:textSize="12.0sp" android:textColor="?pmTextSecondary" android:id="@id/tvTotalTime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0:00" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginBottom="10.0dp">
+            <ImageButton android:id="@id/btnShuffle" android:background="?selectableItemBackgroundBorderless" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_shuffle" android:contentDescription="Shuffle" app:tint="?pmTextSecondary" />
+            <ImageButton android:id="@id/btnPrev" android:background="?selectableItemBackgroundBorderless" android:padding="8.0dp" android:layout_width="44.0dp" android:layout_height="44.0dp" android:src="@drawable/ic_prev" android:scaleType="centerInside" android:contentDescription="Previous" android:layout_marginStart="12.0dp" app:tint="?pmTextPrimary" />
+            <com.google.android.material.floatingactionbutton.FloatingActionButton android:id="@id/fabPlayPause" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_play" android:contentDescription="Play or Pause" android:layout_marginHorizontal="16.0dp" app:backgroundTint="?pmPrimary" app:fabCustomSize="56.0dp" app:maxImageSize="26.0dp" app:tint="?pmBackground" />
+            <ImageButton android:id="@id/btnNext" android:background="?selectableItemBackgroundBorderless" android:padding="8.0dp" android:layout_width="44.0dp" android:layout_height="44.0dp" android:src="@drawable/ic_next" android:scaleType="centerInside" android:contentDescription="Next" android:layout_marginEnd="12.0dp" app:tint="?pmTextPrimary" />
+            <ImageButton android:id="@id/btnRepeat" android:background="?selectableItemBackgroundBorderless" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_repeat" android:contentDescription="Repeat" app:tint="?pmTextSecondary" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.google.android.material.button.MaterialButton android:textColor="?pmTextSecondary" android:id="@id/btnSpeed" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Speed 1.0x" style="@style/Widget.Material3.Button.TextButton" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

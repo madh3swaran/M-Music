@@ -39,8 +39,7 @@
 | :--- | :--- |
 | `M_Music.apk` | Signed release APK (`Build 2`, Android 7.0 – 17) |
 | `CHANGELOG.md` | Full release & build changelog |
-| `README.md` | Project documentation & screenshots |
-| `screenshots/` | App UI & feature showcase screenshots |
+| `README.md` | Project documentation 
 | `mmusic_rust/` | Rust native core crate (`Cargo.toml`, `src/lib.rs`) |
 
 ---

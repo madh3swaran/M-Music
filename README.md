@@ -12,19 +12,6 @@
 
 </div>
 
----
-
-## 📸 Screenshots
-
-<p align="center">
-  <img src="./screenshots/03-home-and-player.jpg" alt="M Music Home & Player" width="280"/>
-  &nbsp;&nbsp;
-  <img src="./screenshots/02-now-playing.jpg" alt="M Music Dynamic Colour Now Playing" width="280"/>
-</p>
-
-<p align="center">
-  <img src="./screenshots/01-features.jpg" alt="M Music Features" width="580"/>
-</p>
 
 ---
 

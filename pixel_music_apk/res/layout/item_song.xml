@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginVertical="0.0dp" app:cardBackgroundColor="@android:color/transparent" app:cardCornerRadius="0.0dp" app:cardElevation="0.0dp" app:strokeWidth="0.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="?selectableItemBackground" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.google.android.material.imageview.ShapeableImageView android:id="@id/ivAlbumArt" android:background="?pmSurfaceElevated" android:layout_width="50.0dp" android:layout_height="50.0dp" android:src="@drawable/ic_music_note" android:scaleType="centerCrop" app:shapeAppearanceOverlay="@style/ShapeAppearance.Material3.Corner.Medium" />
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="12.0dp">
+            <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="?pmTextPrimary" android:ellipsize="end" android:id="@id/tvSongTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" />
+            <TextView android:textSize="12.0sp" android:textColor="?pmTextSecondary" android:ellipsize="end" android:id="@id/tvSongArtist" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:singleLine="true" />
+        </LinearLayout>
+        <TextView android:textSize="10.0sp" android:textStyle="bold" android:textColor="?pmPrimary" android:id="@id/tvFormatBadge" android:background="?pmSurfaceElevated" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="FLAC" android:layout_marginHorizontal="6.0dp" android:paddingHorizontal="6.0dp" android:paddingVertical="2.0dp" />
+        <TextView android:textSize="12.0sp" android:textColor="?pmTextSecondary" android:id="@id/tvDuration" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="3:45" android:layout_marginEnd="4.0dp" />
+        <ImageButton android:id="@id/btnFavorite" android:background="?selectableItemBackgroundBorderless" android:layout_width="34.0dp" android:layout_height="34.0dp" android:src="@drawable/ic_heart_outline" android:contentDescription="Favorite" app:tint="?pmTextSecondary" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

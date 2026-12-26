@@ -1,0 +1,6 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <!-- Cyber-Mecha Pause -->
+    <path android:fillColor="#FF2E93" android:pathData="M5.5,4h4.5v16H5.5z"/>
+    <path android:fillColor="#00F5D4" android:pathData="M14,4h4.5v16H14z"/>
+    <path android:fillColor="#FDF4FF" android:pathData="M7,6h1.5v4H7z M15.5,6H17v4h-1.5z"/>
+</vector>

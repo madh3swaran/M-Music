@@ -1,0 +1,6 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <!-- Cyber-Mecha Note -->
+    <path android:fillColor="#00F5D4" android:pathData="M12,3v11.55c-0.75,-0.35 -1.6,-0.55 -2.5,-0.55C6.46,14 4,16.24 4,19s2.46,5 5.5,5S15,21.76 15,19V8h5V3H12z"/>
+    <path android:fillColor="#FF2E93" android:pathData="M14,5h4v1.5h-4z M7.5,19a2,2 0 1,1 4,0a2,2 0 1,1 -4,0z"/>
+    <path android:fillColor="#FDF4FF" android:pathData="M19,2l1.5,1.5L19,5l-1.5,-1.5z"/>
+</vector>

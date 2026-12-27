@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/settingsRootContainer" android:background="?pmBackground" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/ivCustomBg" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" android:contentDescription="Custom Background" />
+    <View android:id="@id/bgDimOverlay" android:background="#88000000" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/settingsHeader" android:paddingTop="14.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="16.0dp">
+            <ImageButton android:id="@id/btnSettingsBack" android:background="@drawable/bg_pill_surface" android:padding="9.0dp" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_back" android:scaleType="centerInside" android:contentDescription="Back" app:tint="?pmTextPrimary" />
+            <TextView android:textSize="24.0sp" android:textStyle="bold" android:textColor="?pmTextPrimary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Settings" android:layout_marginStart="12.0dp" />
+        </LinearLayout>
+        <ScrollView android:id="@id/settingsScroll" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+            <LinearLayout android:orientation="vertical" android:paddingBottom="28.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="16.0dp">
+                <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="?pmPrimary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="Appearance" android:layout_marginStart="6.0dp" />
+                <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" app:cardBackgroundColor="?pmSurfaceElevated" app:cardCornerRadius="26.0dp" app:cardElevation="0.0dp" app:strokeWidth="0.0dp">
+                    <LinearLayout android:orientation="vertical" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/rowThemeSettings" android:background="?selectableItemBackground" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                            <com.google.android.material.card.MaterialCardView android:layout_width="40.0dp" android:layout_height="40.0dp" app:cardBackgroundColor="?pmSurface" app:cardCornerRadius="20.0dp" app:cardElevation="0.0dp" app:strokeWidth="0.0dp">
+                                <ImageView android:layout_gravity="center" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/ic_palette" app:tint="?pmPrimary" />
+                            </com.google.android.material.card.MaterialCardView>
+                            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="14.0dp">
+                                <TextView android:textSize="15.5sp" android:textStyle="bold" android:textColor="?pmTextPrimary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Themes &amp; Background" />
+                                <TextView android:textSize="12.0sp" android:textColor="?pmTextSecondary" android:id="@id/tvActiveThemeSummary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Themes, Wallpaper &amp; Opacity" />
+                            </LinearLayout>
+                        </LinearLayout>
+                        <LinearLayout android:id="@id/rowBackgroundSettings" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="0.0dp">
+                            <TextView android:id="@id/tvActiveBgSummary" android:layout_width="0.0dp" android:layout_height="0.0dp" />
+                        </LinearLayout>
+                        <View android:background="?pmDivider" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginHorizontal="10.0dp" />
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@+id/rowVisibleTabs" android:background="?selectableItemBackground" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                            <com.google.android.material.card.MaterialCardView android:layout_width="40.0dp" android:layout_height="40.0dp" app:cardBackgroundColor="?pmSurface" app:cardCornerRadius="20.0dp" app:cardElevation="0.0dp" app:strokeWidth="0.0dp">
+                                <ImageView android:layout_gravity="center" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/ic_music_note" app:tint="?pmPrimary" />
+                            </com.google.android.material.card.MaterialCardView>
+                            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="14.0dp">
+                                <TextView android:textSize="15.5sp" android:textStyle="bold" android:textColor="?pmTextPrimary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Configure Tabs" />
+                                <TextView android:textSize="12.0sp" android:textColor="?pmTextSecondary" android:id="@+id/tvVisibleTabsSummary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Select which tabs to show" />
+                            </LinearLayout>
+                        </LinearLayout>
+                        <View android:background="?pmDivider" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginHorizontal="10.0dp" />
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@+id/rowAlbumArtShape" android:background="?selectableItemBackground" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                            <com.google.android.material.card.MaterialCardView android:layout_width="40.0dp" android:layout_height="40.0dp" app:cardBackgroundColor="?pmSurface" app:cardCornerRadius="20.0dp" app:cardElevation="0.0dp" app:strokeWidth="0.0dp">
+                                <ImageView android:layout_gravity="center" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/ic_album" app:tint="?pmPrimary" />
+                            </com.google.android.material.card.MaterialCardView>
+                            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="14.0dp">
+                                <TextView android:textSize="15.5sp" android:textStyle="bold" android:textColor="?pmTextPrimary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Album Art Style" />
+                                <TextView android:textSize="12.0sp" android:textColor="?pmTextSecondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="7 styles: Square, Rounded, Round, Old Radio, Vinyl, Squircle, Framed" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="?pmPrimary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="18.0dp" android:text="Audio &amp; Playback" android:layout_marginStart="6.0dp" />
+                <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" app:cardBackgroundColor="?pmSurfaceElevated" app:cardCornerRadius="26.0dp" app:cardElevation="0.0dp" app:strokeWidth="0.0dp">
+                    <LinearLayout android:orientation="vertical" android:padding="14.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/rowEqualizer" android:background="?selectableItemBackground" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="8.0dp">
+                            <ImageView android:layout_width="22.0dp" android:layout_height="22.0dp" android:src="@drawable/ic_equalizer" app:tint="?pmPrimary" />
+                            <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="?pmTextPrimary" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Equalizer &amp; Bass Boost" android:layout_weight="1.0" android:layout_marginStart="12.0dp" />
+                        </LinearLayout>
+                        <com.google.android.material.materialswitch.MaterialSwitch android:textColor="?pmTextPrimary" android:id="@id/swGapless" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="Gapless Playback" />
+                        <com.google.android.material.materialswitch.MaterialSwitch android:textColor="?pmTextPrimary" android:id="@+id/swCrossfade" android:layout_width="match_parent" android:layout_height="wrap_content" android:checked="true" android:text="Crossfade Playback" />
+                        <com.google.android.material.materialswitch.MaterialSwitch android:textColor="?pmTextPrimary" android:id="@id/swPauseUnplug" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Pause on Headset Unplug" />
+                        <com.google.android.material.materialswitch.MaterialSwitch android:textColor="?pmTextPrimary" android:id="@id/swSkipSilence" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Skip Silence" />
+                        <com.google.android.material.materialswitch.MaterialSwitch android:textColor="?pmTextPrimary" android:id="@id/swFormatBadge" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Audio Format &amp; Hz Badges" />
+                        <com.google.android.material.materialswitch.MaterialSwitch android:textColor="?pmTextPrimary" android:id="@id/swVinylArt" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Album Art Rotation (Vinyl Spin)" />
+                        <com.google.android.material.materialswitch.MaterialSwitch android:textColor="?pmTextPrimary" android:id="@+id/swDynamicColor" android:layout_width="match_parent" android:layout_height="wrap_content" android:checked="true" android:text="Dynamic Album Art Colour" />
+                        <com.google.android.material.materialswitch.MaterialSwitch android:textColor="?pmTextPrimary" android:id="@+id/swBackgroundSync" android:layout_width="match_parent" android:layout_height="wrap_content" android:checked="true" android:text="Instant Cache &amp; Background Sync" />
+                        <LinearLayout android:orientation="vertical" android:id="@id/rowMinDuration" android:background="?selectableItemBackground" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="8.0dp">
+                            <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="?pmTextPrimary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Minimum Track Duration" />
+                            <TextView android:textSize="12.0sp" android:textColor="?pmTextSecondary" android:id="@id/tvMinDurationValue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Hide tracks shorter than 15s" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="?pmPrimary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="18.0dp" android:text="Creator &amp; Developer" android:layout_marginStart="6.0dp" />
+                <com.google.android.material.card.MaterialCardView android:id="@id/cardDeveloper" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" app:cardBackgroundColor="?pmSurfaceElevated" app:cardCornerRadius="26.0dp" app:cardElevation="0.0dp" app:strokeWidth="0.0dp">
+                    <LinearLayout android:orientation="vertical" android:padding="18.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                            <com.google.android.material.imageview.ShapeableImageView android:id="@id/ivDevAppIcon" android:layout_width="64.0dp" android:layout_height="64.0dp" android:src="@drawable/ic_dev_avatar" android:scaleType="centerCrop" app:shapeAppearanceOverlay="@style/ShapeAppearance.Material3.Corner.Full" app:strokeColor="?pmPrimary" app:strokeWidth="2.0dp" />
+                            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="14.0dp">
+                                <TextView android:textSize="19.0sp" android:textStyle="bold" android:textColor="?pmTextPrimary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/dev_name" />
+                                <TextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="?pmPrimary" android:background="@drawable/bg_pill_surface" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="Audio Systems Architect" android:paddingHorizontal="12.0dp" android:paddingVertical="3.0dp" />
+                                <TextView android:textSize="11.5sp" android:textColor="?pmTextSecondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="@madh3swaran • Media3 + Rust" />
+                            </LinearLayout>
+                        </LinearLayout>
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dp">
+                            <com.google.android.material.button.MaterialButton android:textSize="12.5sp" android:textColor="?pmBackground" android:id="@id/btnBridgeGithub" android:layout_width="0.0dp" android:layout_height="42.0dp" android:layout_marginEnd="6.0dp" android:text="GitHub" android:layout_weight="1.0" app:backgroundTint="?pmPrimary" app:cornerRadius="21.0dp" app:icon="@drawable/ic_github" app:iconSize="17.0dp" app:iconTint="?pmBackground" />
+                            <com.google.android.material.button.MaterialButton android:textSize="12.5sp" android:textColor="?pmPrimary" android:id="@id/btnBridgeTelegram" android:layout_width="0.0dp" android:layout_height="42.0dp" android:layout_marginStart="6.0dp" android:text="Telegram" android:layout_weight="1.0" app:backgroundTint="?pmSurface" app:cornerRadius="21.0dp" app:icon="@drawable/ic_telegram" app:iconSize="17.0dp" app:iconTint="?pmPrimary" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" app:cardBackgroundColor="?pmSurfaceElevated" app:cardCornerRadius="26.0dp" app:cardElevation="0.0dp" app:strokeWidth="0.0dp">
+                    <LinearLayout android:orientation="vertical" android:padding="14.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/rowSourceCode" android:background="?selectableItemBackground" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="10.0dp">
+                            <ImageView android:layout_width="22.0dp" android:layout_height="22.0dp" android:src="@drawable/ic_code" app:tint="?pmPrimary" />
+                            <TextView android:textSize="15.0sp" android:textColor="?pmTextPrimary" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Source Code &amp; License" android:layout_weight="1.0" android:layout_marginStart="12.0dp" />
+                            <TextView android:textSize="12.0sp" android:textColor="?pmTextSecondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="GitHub • GPL-3.0" />
+                        </LinearLayout>
+                        <LinearLayout android:id="@id/rowLicense" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="0.0dp" />
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/rowSupportedFormats" android:background="?selectableItemBackground" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="10.0dp">
+                            <ImageView android:layout_width="22.0dp" android:layout_height="22.0dp" android:src="@drawable/ic_music_note" app:tint="?pmPrimary" />
+                            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="12.0dp">
+                                <TextView android:textSize="15.0sp" android:textColor="?pmTextPrimary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Hi-Res &amp; Open-Source Formats" />
+                                <TextView android:textSize="11.0sp" android:textColor="?pmTextSecondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="44.1–384 kHz / 32-bit • DSD64–256 • FLAC, ALAC, WAV, APE, WV, DSF, DFF, OPUS, OGG, AAC, M4A, MP3, WMA, AMR, MIDI, MKA, AIFF, TAK, TTA" />
+                            </LinearLayout>
+                        </LinearLayout>
+                        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp">
+                            <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/rowChangelog" android:background="@drawable/bg_pill_surface" android:layout_width="0.0dp" android:layout_height="40.0dp" android:layout_weight="1.0" android:layout_marginEnd="6.0dp" android:paddingHorizontal="10.0dp">
+                                <ImageView android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/ic_info" app:tint="?pmPrimary" />
+                                <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="?pmPrimary" android:id="@id/tvAppVersion" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="6.0dp" android:text="Build 5" />
+                            </LinearLayout>
+                            <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@+id/rowCheckUpdate" android:background="@drawable/bg_pill_surface" android:layout_width="0.0dp" android:layout_height="40.0dp" android:layout_weight="1.0" android:layout_marginStart="6.0dp" android:paddingHorizontal="10.0dp">
+                                <ImageView android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/ic_refresh" app:tint="?pmSecondary" />
+                                <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="?pmSecondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="6.0dp" android:text="Check Updates" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+</FrameLayout>
